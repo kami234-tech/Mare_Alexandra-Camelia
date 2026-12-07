@@ -26,8 +26,11 @@
     <PackageReference Include="OllamaSharp" Version="5.5.2" />
     <PackageReference Include="Scalar.AspNetCore" Version="3.4.1" />
   </ItemGroup>
+	<ItemGroup>
+		<Protobuf Include="Protos\recommender.proto" GrpcServices="Server" />
+	</ItemGroup>
 
-  <ItemGroup>
+	<ItemGroup>
     <None Update="MLModels\BookRecommender.zip">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
